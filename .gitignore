@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Data and generated outputs
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.pkl
+*.pickle
+*.npz
+
+# Environment and OS
+.env
+.DS_Store
+Thumbs.db
